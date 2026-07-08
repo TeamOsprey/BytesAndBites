@@ -41,7 +41,7 @@ Vote on the future topics: [Poll](https://novascotia-my.sharepoint.com/:fl:/r/pe
   
 ## 2025-10-21
 - We rewatched [Modular Monolith lesson](https://developertoarchitect.com/lessons/lesson159.html)
-- We continued watching [this video])https://youtu.be/Xo3rsiZYsJQ)
+- We continued watching [this video](https://youtu.be/Xo3rsiZYsJQ)
 - We started looking into [this github repo](https://github.com/kgrzybek/modular-monolith-with-ddd) as an example of Modular Monolith application
 - We also looked at [C4 Model website](https://c4model.com/diagrams) to better understand the diagrams in the repo
 - Next session we will continue looking at the structure of each module in the above repo
