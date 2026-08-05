@@ -3,6 +3,16 @@ Click here to access our [miro board](https://miro.com/app/board/uXjVLq3f7QE=/)
 
 Vote on the future topics: [Poll](https://novascotia-my.sharepoint.com/:fl:/r/personal/andrew_smith_novascotia_ca/Documents/Microsoft%20Teams%20Chat%20Files/Lunch%20and%20Learn%20Loop%20paragraph.loop?d=wa98bdf5b377a456e87a8a2e4905e69e0&csf=1&web=1&e=l3MLk6&nav=cz0lMkZwZXJzb25hbCUyRmFuZHJld19zbWl0aF9ub3Zhc2NvdGlhX2NhJmQ9YiUyMU83OFJBRTBsQUVheV9tNzV5d3RjQmFIRDJiMlNNWlpJa05sal9PZmEwdDliNlQ3SEkwMDFUNGlQb181c2llTmomZj0wMUxMSFRXUUszMzZGMlM2UlhOWkNZUEtGQzRTSUY0MlBBJmM9JTJGJmE9TG9vcEFwcA%3D%3D)
 
+## 2026-08-05
+- We watched these talks:
+  
+  - [What to teach when AI writes the code | Rainer Stropek | TEDxLinz](https://www.youtube.com/watch?v=yhGzXULZkEw)
+  - ["Software Fundamentals Matter More Than Ever" — Matt Pocock](https://www.youtube.com/watch?v=v4F1gFy-hqg)
+
+- Repository of skills related to the second video:
+  - https://github.com/mattpocock/skills/tree/main/skills
+  - https://www.aihero.dev/skills
+  
 ## 2026-07-08
 - We watched a Google I/O presentation titled [Software engineering at the tipping point](https://www.youtube.com/watch?v=2n41YjR5QfU) about the impact of AI on the future of the software ecosystem.
   
